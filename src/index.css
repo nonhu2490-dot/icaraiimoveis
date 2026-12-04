@@ -1,0 +1,246 @@
+@import "tailwindcss";
+
+:root {
+  --marinho: #0A1622;
+  --marinho-2: #10222F;
+  --areia: #F4EFE6;
+  --papel: #FBF9F4;
+  --tinta: #14202B;
+  --dourado: #C2A15C;
+  --dourado-claro: #E5C883;
+  --cinza-mar: #6B7A83;
+}
+
+@layer base {
+  html {
+    background-color: var(--areia);
+    color: var(--tinta);
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--areia);
+    color: var(--tinta);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-serif-editorial {
+    font-family: 'Fraunces', Georgia, serif;
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.editorial-kicker {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Botões arredondados arquitetônicos com brilho acetinado (Shimmer & Lift)
+   ========================================================================== */
+.btn-luxury-gold,
+.btn-luxury-navy,
+.btn-luxury-glass,
+.btn-luxury-outline {
+  position: relative;
+  overflow: hidden;
+  border-radius: 9999px;
+  transition:
+    transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease;
+  will-change: transform;
+}
+
+.btn-luxury-gold::before,
+.btn-luxury-navy::before,
+.btn-luxury-glass::before,
+.btn-luxury-outline::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 55%;
+  height: 100%;
+  background: linear-gradient(
+    110deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.28) 50%,
+    transparent 100%
+  );
+  transform: translateX(-165%) skewX(-20deg);
+  transition: transform 620ms cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.btn-luxury-gold:hover::before,
+.btn-luxury-navy:hover::before,
+.btn-luxury-glass:hover::before,
+.btn-luxury-outline:hover::before {
+  transform: translateX(260%) skewX(-20deg);
+}
+
+.btn-luxury-gold {
+  background: linear-gradient(135deg, #D5B570 0%, #C2A15C 55%, #B49048 100%);
+  color: #0A1622;
+  box-shadow: 0 8px 24px -10px rgba(194, 161, 92, 0.65);
+}
+.btn-luxury-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px -10px rgba(194, 161, 92, 0.85);
+}
+.btn-luxury-gold:active {
+  transform: translateY(0) scale(0.97);
+}
+
+.btn-luxury-navy {
+  background: linear-gradient(135deg, #10222F 0%, #0A1622 100%);
+  color: #F4EFE6;
+  box-shadow: 0 10px 24px -12px rgba(10, 22, 34, 0.65);
+}
+.btn-luxury-navy:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px -12px rgba(10, 22, 34, 0.85);
+}
+.btn-luxury-navy:active {
+  transform: translateY(0) scale(0.97);
+}
+
+.btn-luxury-glass {
+  background-color: rgba(10, 22, 34, 0.45);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(194, 161, 92, 0.55);
+  color: #F4EFE6;
+}
+.btn-luxury-glass:hover {
+  transform: translateY(-2px);
+  background-color: rgba(194, 161, 92, 0.16);
+  border-color: #E5C883;
+  box-shadow: 0 12px 28px -12px rgba(194, 161, 92, 0.45);
+}
+.btn-luxury-glass:active {
+  transform: translateY(0) scale(0.97);
+}
+
+.btn-luxury-outline {
+  background-color: rgba(251, 249, 244, 0.7);
+  border: 1px solid rgba(20, 32, 43, 0.18);
+  color: #14202B;
+}
+.btn-luxury-outline:hover {
+  transform: translateY(-2px);
+  background-color: #0A1622;
+  border-color: #0A1622;
+  color: #F4EFE6;
+  box-shadow: 0 12px 26px -12px rgba(10, 22, 34, 0.55);
+}
+.btn-luxury-outline:active {
+  transform: translateY(0) scale(0.97);
+}
+
+/* Marquee contínuo GPU-compositor para bairros */
+@keyframes editorialMarquee {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+
+.animate-editorial-marquee {
+  display: flex;
+  width: max-content;
+  animation: editorialMarquee 38s linear infinite;
+  will-change: transform;
+}
+
+.animate-editorial-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Subtle film grain strictly on dark cinema sections, transform-only */
+@keyframes filmGrainShift {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  25% { transform: translate3d(-1.5%, 1%, 0); }
+  50% { transform: translate3d(1%, -1.5%, 0); }
+  75% { transform: translate3d(-1%, -0.5%, 0); }
+}
+
+.film-grain {
+  pointer-events: none;
+  position: absolute;
+  inset: -4%;
+  opacity: 0.04;
+  background-image: radial-gradient(rgba(244, 239, 230, 0.7) 0.5px, transparent 0.5px);
+  background-size: 3px 3px;
+  animation: filmGrainShift 8s steps(6) infinite;
+  will-change: transform;
+}
+
+/* Ken Burns slow cinema pan for hero */
+@keyframes heroKenBurns {
+  0% { transform: scale(1.0) translate3d(0, 0, 0); }
+  100% { transform: scale(1.08) translate3d(-0.6%, -0.4%, 0); }
+}
+
+.hero-ken-burns {
+  animation: heroKenBurns 18s ease-out forwards;
+  will-change: transform;
+}
+
+/* Subtle editorial hover zoom */
+.property-photo-zoom {
+  transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+.group:hover .property-photo-zoom {
+  transform: scale(1.045);
+}
+
+.gold-underline-grow {
+  transform-origin: left;
+  transform: scaleX(0);
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.group:hover .gold-underline-grow {
+  transform: scaleX(1);
+}
+
+/* Focus ring accessibility */
+:focus-visible {
+  outline: 2px solid var(--dourado);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  .film-grain,
+  .hero-ken-burns,
+  .animate-editorial-marquee {
+    animation: none !important;
+    transform: none !important;
+  }
+  .property-photo-zoom,
+  .gold-underline-grow,
+  .btn-luxury-gold,
+  .btn-luxury-navy,
+  .btn-luxury-glass,
+  .btn-luxury-outline {
+    transition: none !important;
+  }
+  .btn-luxury-gold::before,
+  .btn-luxury-navy::before,
+  .btn-luxury-glass::before,
+  .btn-luxury-outline::before {
+    display: none !important;
+  }
+}
