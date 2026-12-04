@@ -1,0 +1,6 @@
+{
+  "name": "Icaraí Imóveis",
+  "description": "Conectando pessoas aos endereços mais desejados de Niterói. Apartamentos e coberturas em Icaraí e na orla de Niterói apresentados por Luzanira Campos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

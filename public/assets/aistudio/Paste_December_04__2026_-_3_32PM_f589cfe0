@@ -1,0 +1,374 @@
+# MASTER PROMPT 2026 — GOOGLE AI STUDIO BUILDER
+## ICARAÍ IMÓVEIS — SITE CINEMATOGRÁFICO, IMOBILIÁRIA REAL DE NITERÓI
+
+Cole este prompt inteiro, sem cortar, no Google AI Studio Builder.
+Ele substitui qualquer prompt anterior. Em especial: **apague “Vem com Brasileiro”, apague o projeto do corretor Benjamim e não reaproveite nada deles.**
+
+---
+
+## 0. MISSÃO — LEIA ANTES DE ESCREVER QUALQUER CÓDIGO
+
+Você vai construir, de uma só vez, o site completo da **Icaraí Imóveis**, uma imobiliária real de Niterói/RJ cujo conteúdo nasce do Instagram oficial:
+
+**Perfil oficial — única fonte de verdade da marca:**
+https://www.instagram.com/icarai.imoveis
+
+- Nome exibido: **Icaraí Imóveis**
+- Usuário: **@icarai.imoveis**
+- Tipo de conta: **Business**
+- Slogan que aparece no encerramento dos vídeos do perfil:
+  **“Conectando pessoas aos endereços mais desejados de Niterói.”**
+- Link que está hoje na bio (WhatsApp):
+  https://wa.me/5521970183509?text=Olá,%20estou%20procurando%20um%20imóvel%20em%20Niterói
+- WhatsApp oficial confirmado: **+55 (21) 97018-3509**
+- Rosto e voz da marca nos posts: **Luzanira Campos, corretora** — é ela quem apresenta quase todos os tours em vídeo, fala com a câmera, assina as legendas e atende o cliente. Frases reais dela nas legendas: “SERÁ UM PRAZER ATENDÊ-LO”, “VENHA CONHECER”, “VENHA FAZER UMA VISITA”.
+- Experiência citada nas legendas: **25 anos de atuação no mercado de alto padrão de Niterói**. Use só se mantiver a atribuição “segundo as publicações do perfil” até a administradora confirmar no painel.
+- E-mail que aparece em legendas do perfil: **icaraii.imoveis@gmail.com** — ATENÇÃO: há grafias parecidas em alguns posts. **Não publique outro e-mail. Use exatamente este e marque no painel administrativo: “e-mail a reconfirmar pela administradora”.**
+
+**Isto É uma imobiliária.** Venda de apartamentos e coberturas, predominantemente de alto padrão, em Niterói — com foco absoluto em Icaraí e na orla. Não é turismo, não é comércio genérico, não é outro corretor.
+
+Se qualquer dado deste prompt conflitar com um post real do perfil, **o post real vence** e você deve sinalizar o conflito no painel, nunca “corrigir” inventando um terceiro dado.
+
+---
+
+## 1. REGRA DE OURO — ZERO CARA DE IA, ZERO TEMPLATE GENÉRICO
+
+Este site precisa parecer feito por uma equipe sênior de webdesign + direção de arte + direção de fotografia, contratada por uma imobiliária boutique. Não por um gerador.
+
+### 1.1. Proibido — presença de qualquer item abaixo reprova o projeto
+- Layout padrão de template imobiliário: hero com busca em caixinha branca, 3 cards iguais, seção “por que nós” com 4 ícones, depoimentos em carrossel genérico, rodapé padrão.
+- Cards todos do mesmo tamanho, mesma sombra, mesmo raio, alinhados numa grade monótona.
+- Gradiente roxo/azul de IA, glassmorphism gratuito, blobs, esferas 3D, brilhos neon.
+- Ícones de biblioteca usados como decoração sem função.
+- Textos em “lorem”, “imóvel dos sonhos”, “não perca essa oportunidade única”, “equipe apaixonada”, ou qualquer frase que caberia em qualquer imobiliária do Brasil.
+- Fotos de banco de imagem apresentadas como se fossem fotos de um imóvel à venda.
+- Depoimentos, avaliações 5 estrelas, números de vendas, anos de fundação, CRECI, endereço de escritório, seguidores ou métricas **inventados**.
+- Botões que não fazem nada, formulários que não salvam, “integração conectada” falsa, contadores animados falsos.
+- Inglês nas interfaces públicas. Todo o site público é em **português brasileiro**.
+
+### 1.2. Obrigatório — assinatura de equipe real
+- Direção de arte com ponto de vista: o site é sobre **a luz da Praia de Icaraí, a Baía de Guanabara, o MAC e a vida a poucos metros da orla**. Toda decisão visual remete a isso.
+- Composição editorial, como revista de arquitetura: títulos grandes, respiro, assimetria intencional, números de capítulo (“01 — Icaraí”, “02 — Imóveis”, “03 — A corretora”), notas de rodapé, legendas de foto pequenas.
+- Imperfeição controlada e humana: legendas escritas como uma pessoa escreveria, datas, nomes de ruas e de edifícios reais, detalhes específicos de cada imóvel.
+- Microcopy real em todos os estados: vazio, erro, carregando, sucesso, sem resultado na busca.
+- Cada seção responde a uma pergunta real do comprador. Se uma seção não responde a nada, ela não entra.
+
+---
+
+## 2. DIREÇÃO CINEMATOGRÁFICA — PERFEITAMENTE CINEMATOGRÁFICO
+
+Não é “site bonito com vídeo”. É linguagem de cinema aplicada à web, sem sacrificar velocidade nem usabilidade no celular.
+
+### 2.1. Linguagem de câmera
+- **Abertura de filme:** NÃO existe preloader genérico de logotipo. A abertura deste site é o **vídeo de intro real fornecido pela administradora**, especificado na íntegra na Seção 2A abaixo — ela substitui qualquer preloader. Leia a 2A antes de codar qualquer coisa da primeira tela.
+- **Hero como plano-sequência:** imagem/vídeo em tela cheia da orla de Icaraí ao entardecer, câmera em movimento lentíssimo (zoom 1,0 → 1,08 em 18s, efeito dolly/Ken Burns suave), letterbox sutil nos primeiros segundos que se abre. Título entra em duas linhas, com máscara de revelação linha a linha.
+- **Transições de cena, não de página:** ao rolar, cada seção entra como um novo plano — fade + deslocamento curto, parallax em camadas (fundo 0,85x, texto 1x, foto 1,12x), cortes secos onde o ritmo pede.
+- **Profundidade de campo simulada:** em galerias, foto em foco nítida e vizinhas levemente dessaturadas até o hover/seleção.
+- **Grão de filme:** overlay de grain animado em opacidade 0,03–0,05 apenas no hero e nas seções escuras. Desliga em `prefers-reduced-motion` e em telas fracas.
+- **Paleta de cor de cinema:** sombras azul-marinho, luz dourada de fim de tarde, pele e madeira nos interiores. Nada de cor saturada gratuita.
+- **Trilha visual dos Reels:** a página de cada imóvel abre como o Reel dele — primeiro o vídeo vertical/emoldurado, depois os detalhes. O visitante reconhece o post que viu no Instagram.
+
+### 2.2. Ritmo e movimento — bibliotecas e regras
+Use, nesta ordem de preferência, o que estiver disponível no projeto: **GSAP + ScrollTrigger, Lenis (scroll suave), Motion/Framer Motion**. Se uma lib não existir, implemente o equivalente em CSS/IntersectionObserver — **não trave o projeto por falta de lib**.
+- Scroll suave com Lenis, inércia curta, sem “flutuar”.
+- Revelações por ScrollTrigger com `once: true`, deslocamento máximo de 24px, duração 0,6–0,9s, easing `power3.out`.
+- Parallax apenas em transform/opacity (GPU), nunca em top/left.
+- Hover de imóvel: foto escala 1,04, uma linha dourada cresce sob o título, bairro e preço sobem 2px. Nada de bounce, nada de rotação.
+- Cursor customizado: **não** usar em touch; no desktop, apenas um ponto discreto que vira “Ver imóvel” sobre as fotos — e some se atrapalhar a leitura.
+- Respeitar integralmente `prefers-reduced-motion`: sem parallax, sem zoom, sem grain, transições instantâneas.
+- Performance é parte da direção: hero com poster, vídeo só carrega após interação ou em viewport, imagens com `loading=lazy` fora do hero, alvo LCP < 2,5s no mobile.
+
+### 2.3. Som
+Sem autoplay com som. Se houver vídeo com narração da Luzanira, ele começa mudo, com botão claro “Ouvir a apresentação”.
+
+---
+
+## 2A. INTRO DE CINEMA — O VÍDEO FORNECIDO (SEÇÃO OBRIGATÓRIA E PRIORITÁRIA)
+
+Esta é a primeira coisa que o visitante vê. Trate como a abertura de um filme, não como um banner.
+
+### 2A.1. O arquivo — exatamente este, exatamente assim
+- Arquivo fornecido junto com este prompt: **`intro-icarai-imoveis.mp4`**
+- Dados reais do arquivo (não altere o conteúdo, não recorte, não troque a trilha, não re-edite):
+  - Duração: **30 segundos** · Vertical **478 × 850 (9:16)** · H.264 · 24 fps · **sem faixa de áudio (vídeo mudo)** · ~6,5 MB
+  - Conteúdo: abertura com o planeta Terra aproximando até a América do Sul → aéreos da Praia de Icaraí e da orla de Niterói → assinatura dourada “Luzanira Campos” → lago do Campo de São Bento → casarão histórico → MAC Niterói → pôr do sol na orla com o Pão de Açúcar e barcos na baía no plano final.
+  - Poster fornecido junto: **`intro-poster.jpg`** (frame aéreo da Praia de Icaraí) — usar como `poster` do vídeo e como fundo enquanto o vídeo carrega.
+- **Onde o arquivo mora no projeto (regra de deploy):**
+  - Salve em **`public/videos/intro-icarai-imoveis.mp4`** e o poster em **`public/videos/intro-poster.jpg`**.
+  - Referencie sempre pelo caminho absoluto **`/videos/intro-icarai-imoveis.mp4`** — nunca importe o vídeo de `src/assets` (isso entra no bundle, trava o build/carregamento e quebra na Vercel).
+  - Arquivo em `public/` é servido como estático pela CDN da Vercel, junto com o site, sem custo de função e sem depender de YouTube/Vimeo/Instagram. **É proibido** hospedar a intro em outro lugar, trocar por um vídeo de banco, gerar uma intro por IA ou usar um vídeo parecido.
+  - Se, na hora de montar o projeto, o arquivo não estiver presente na pasta, **pare e peça o arquivo `intro-icarai-imoveis.mp4`** — não substitua por nada.
+  - Configure cache longo para ele no `vercel.json` (ou headers equivalentes):
+    ```json
+    { "headers": [ { "source": "/videos/(.*)", "headers": [
+      { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+    ] } ] }
+    ```
+  - Versão otimizada: se conseguir gerar sem perder qualidade visível, crie também `public/videos/intro-icarai-imoveis.webm` (VP9/AV1) e liste as duas `<source>` (webm primeiro, mp4 como garantia). Se não conseguir gerar com segurança, publique só o MP4 original — nunca reduza a resolução nem aumente a compressão a ponto de aparecer bloco/artefato no céu e no mar.
+
+### 2A.2. Comportamento — tela cheia, só um botão
+- A intro ocupa **100% da tela, sempre**: container `position: fixed; inset: 0; width: 100vw; height: 100dvh` (com fallback `100vh`), `z-index` acima de tudo, fundo preto/marinho enquanto carrega.
+- O vídeo preenche sem distorcer — **nunca esticar, nunca espremer**:
+  - Celular e telas verticais/estreitas: `object-fit: cover; object-position: center`.
+  - Desktop e telas largas (o vídeo é vertical): técnica de cinema vertical — camada de fundo com o **próprio vídeo ampliado, desfocado (blur 40px) e escurecido a 55%** preenchendo toda a tela + o vídeo nítido em `cover` centralizado por cima com leve sombra. Resultado: tela cheia de verdade em qualquer formato, sem faixa preta, sem corte que destrua o enquadramento e sem imagem esticada.
+  - `autoplay muted playsInline preload="auto"`, sem controles, sem loop, sem botão de play, sem legenda, sem logotipo sobreposto, sem barra de progresso, sem texto por cima. **O vídeo já tem a assinatura “Luzanira Campos” dentro dele — não duplique nada sobre a imagem.**
+- **Único elemento de interface permitido: o botão “Pular intro”.**
+  - Texto exato: **“Pular intro”** + seta fina “→” (ícone Lucide `SkipForward` ou seta, discreto).
+  - Posição: canto inferior direito, `bottom: max(20px, env(safe-area-inset-bottom))`, acima das áreas de gesto do celular.
+  - Estilo: vidro escuro sutil (`rgba(10,22,34,.45)` + `backdrop-blur`), texto areia 13px com tracking, filete dourado fino ao redor, raio 999px, área de toque mínima de 44px. Aparece com fade após **1 segundo** de vídeo (antes disso a tela é só o filme) e fica até o fim.
+  - Acessível: é um `<button>` de verdade, focável, com `aria-label="Pular intro"`, e as teclas **Esc** e **Enter** (com o botão focado) também pulam. Respeita o foco visível.
+  - Ao clicar/tocar: pula **na hora**, com a transição da seção 2A.3 — sem esperar, sem confirmação, sem animação longa.
+
+### 2A.3. Transição de saída — do filme direto pro site, sem corte seco
+- Dispara em três casos, com o **mesmo** efeito: (1) o vídeo termina (`ended`); (2) usuário clica em “Pular intro”; (3) qualquer erro/falha de carregamento (ver 2A.5).
+- Efeito, 900ms no total, só `opacity` e `transform` (GPU):
+  1. O vídeo dá um leve push-in final (`scale 1 → 1,04`) enquanto um véu marinho sobe de 0 → 100% de opacidade por cima dele;
+  2. A camada da intro faz fade-out completo;
+  3. Por baixo, o **site já está montado e carregado** (ver 2A.4): o hero aparece com seu título revelando linha a linha, como se o filme continuasse no site.
+- Ao fim da transição: remover o elemento da intro do DOM (não só esconder), pausar e liberar o vídeo (`removeAttribute('src')` + `load()` no elemento removido), devolver o scroll, e mover o foco para o conteúdo principal (`<main tabindex="-1">`) sem rolar a página.
+- Travar o scroll (`overflow: hidden` no body) **só** enquanto a intro está visível. Qualquer clique em “Pular intro” destrava imediatamente.
+
+### 2A.4. Velocidade — a intro não pode travar o site (regra de ouro desta seção)
+O site precisa nascer rápido **por causa** da intro, não apesar dela:
+- **O site carrega por baixo da intro, em paralelo.** O React monta a home completa (hero, imóveis, todas as seções) escondida atrás da intro desde o primeiro segundo. Quando a intro sai — aos 30s ou no pulo — o site já está pronto, sem spinner, sem skeleton, sem “carregando”.
+- Ordem de rede obrigatória: 1º o MP4 da intro (`<link rel="preload" as="video">` no head, só na home); 2º fonte do título e CSS crítico; 3º o resto, tudo com `lazy` fora da primeira dobra. A intro **não** espera o site, e o site **não** espera a intro.
+- Orçamento de performance (trate como critério de pronto, seção 11):
+  - JS inicial da home: o menor possível, com **code-splitting por rota** — admin, galerias pesadas e GSAP/Lenis carregam sob demanda, **depois** da intro ou ao entrar na rota, nunca no bundle inicial.
+  - Fontes: no máximo 2 famílias, `font-display: swap`, pré-carregar só os pesos do hero.
+  - Imagens: WebP/AVIF, `srcset` responsivo, hero com poster e `fetchpriority="high"`, todo o resto `loading="lazy"` + `decoding="async"`. Nada de imagem original de vários MB direto do Instagram.
+  - Animações só em `transform/opacity`; grain desligado em aparelho fraco e em `prefers-reduced-motion` / `save-data`.
+  - Alvos: **LCP < 2,5s, INP < 200ms, CLS < 0,1** no mobile; a intro começa a tocar em até ~1,5s numa conexão 4G comum (poster aparece instantaneamente enquanto isso).
+- **Não repetir a intro a cada clique:** ela toca na **primeira visita da sessão**. Ao pular ou terminar, grave `sessionStorage.setItem('icarai-intro-seen','1')`; navegação interna e retorno à home na mesma sessão vão direto ao site. Nova sessão = intro de novo (é a abertura da marca). Nunca grave em `localStorage` permanente — ninguém merece ver intro forçada pra sempre.
+- Botões/links dentro da intro: nenhum, além do “Pular intro”. Deep link: se a URL tiver hash (ex.: `/#imoveis`) ou vier de um link direto para um imóvel, **não mostre a intro** — vá direto ao destino.
+
+### 2A.5. Falhas — nunca prenda o visitante
+- Se o vídeo der `error`, travar em `stalled` por mais de 4s, ou `canplay` não chegar em até 5s: mostrar o poster em tela cheia por no máximo 1s e executar a mesma transição de saída. O site abre normalmente, sem mensagem de erro para o visitante (registrar o erro só no console/painel de diagnóstico).
+- Se o usuário estiver com `prefers-reduced-motion` ou `Save-Data` ativo: **não tocar a intro** — mostrar o poster como primeira dobra do hero e ir direto ao site.
+- Se o navegador bloquear autoplay (não deve, pois é mudo + playsInline): o poster fica em tela cheia com o mesmo botão, agora rotulado **“Entrar no site”**, que também inicia a transição. Nunca deixe uma tela preta morta.
+- Testar a intro em: Chrome/Android, Safari/iPhone (atenção ao `100dvh` e à barra de endereço), desktop largo 21:9, e com a aba “Slow 4G” do DevTools — em todos, ou o filme toca liso ou o site abre rápido. Travou = reprovado.
+
+### 2A.6. No painel administrativo
+- Seção “Intro do site”: mostra o arquivo atual, duração/formato, prévia do vídeo, e permite **substituir o arquivo** (upload para `public/videos/` no deploy ou para o Blob/Storage configurado, atualizando a configuração do site) e ligar/desligar a intro. Trocar o arquivo **não** muda nenhuma regra desta seção: continua tela cheia, mudo, só com “Pular intro”, uma vez por sessão.
+
+---
+
+## 3. AUDITORIA REAL DO PERFIL — O QUE JÁ ESTÁ CONFIRMADO
+
+Não pesquise do zero nem invente: parta desta auditoria, feita a partir das publicações do perfil, e complete no painel o que estiver marcado como pendente.
+
+| Item | Status | Valor confirmado / orientação |
+|---|---|---|
+| Nome | CONFIRMADO | Icaraí Imóveis |
+| Usuário | CONFIRMADO | @icarai.imoveis |
+| Atividade | CONFIRMADO | Imobiliária — venda de imóveis, foco alto padrão, Niterói/RJ |
+| Slogan | CONFIRMADO | “Conectando pessoas aos endereços mais desejados de Niterói.” |
+| WhatsApp | CONFIRMADO | +55 (21) 97018-3509 — link da bio |
+| Corretora / rosto da marca | CONFIRMADO | Luzanira Campos — apresenta os tours, assina as legendas |
+| E-mail em legendas | CONFIRMAR GRAFIA NO PAINEL | icaraii.imoveis@gmail.com |
+| CRECI | NÃO DISPONÍVEL | **Não exibir número algum.** Campo vazio no painel até a administradora preencher. Nunca gerar um número. |
+| Endereço do escritório | NÃO DISPONÍVEL | Não exibir endereço físico. Contato = WhatsApp, e-mail e Instagram até confirmação. |
+| Ano de fundação | NÃO DISPONÍVEL | Não exibir. |
+| Depoimentos de clientes | NÃO DISPONÍVEL | Não criar seção de depoimentos até existirem depoimentos reais autorizados cadastrados no painel. |
+| Bairros com posts reais | CONFIRMADO | Icaraí, Jardim Icaraí, Charitas, São Francisco / Chácaras São Francisco, Piratininga, Ingá e arredores da orla de Niterói |
+| Formato dominante | CONFIRMADO | Reels de tour guiado pela corretora + cards de imóveis; fotos de interiores, varandas, vistas para a baía/mar |
+| Tom de voz | CONFIRMADO | Direto, acolhedor, pessoal, sem juridiquês: convida para visita, dá preço e ficha técnica na legenda, assina pessoalmente |
+
+### 3.1. Imóveis reais extraídos dos posts — base inicial do catálogo
+Cadastre estes imóveis no banco inicial (`properties` / seed), **cada um ligado ao link real do post de origem**. Preço, quartos e vagas abaixo vieram das legendas/vídeos citados. Onde duas publicações divergem, mantenha o campo com selo interno **“VERIFICAR”** e, no site público, mostre “Consulte” em vez de chutar um número.
+
+1. **Ed. Strauss Vista — Praia de Icaraí** — Reel: https://www.instagram.com/reel/DY7yn0hTL6c/
+   Frente mar, varandas onduladas, vista deslumbrante para a baía. 4 quartos, suítes, 2 vagas. Um post cita **R$ 3.800.000** e 3 suítes; outro, do Ed. Strauss, cita 4 quartos / 2 suítes / 2 vagas — marcar suítes como VERIFICAR.
+2. **Ed. Strauss — Icaraí** — Reel: https://www.instagram.com/reel/DgfRyoMxC2c/
+   “Strauss — Vista Deslumbrante”. Planta ampla, varandão, 4 quartos (2 suítes), 2 vagas, piso em madeira, muita luz.
+3. **Ed. Oscar Pereira da Silva — Rua Presidente Backer, Icaraí** — Reel: https://www.instagram.com/reel/DgP1OvUx5pN/
+   Apartamento reformado, próximo à praia, apresentado pessoalmente pela Luzanira. Sala ampla, varanda, closet, cozinha integrada.
+4. **Quadra da Praia — Charitas/Icaraí** — Reel: https://www.instagram.com/reel/DUBu_NYE3Nq/
+   Varanda gourmet, 3 quartos, 2 vagas, quadra da praia.
+5. **Quadrissima da Praia — frente mar, Niterói** — Reel: https://www.instagram.com/reel/DXkcsDeE8St/
+   Vista mar e montanha, sala integrada à varanda. Há divergência de ficha entre vídeo e legenda — preço e quartos = VERIFICAR antes de publicar número.
+6. **Villa Cipriane — Praia de Icaraí** — post/Reel do perfil (buscar no feed importado)
+   Descrito nas legendas como “um clássico da praia de Icaraí”: amplo, exclusivo, vista panorâmica para o mar.
+7. **Tavares de Macedo — Icaraí** — Reel: https://www.instagram.com/reel/Df-ZIUsTBVr/
+   280 m², 4 quartos (2 suítes), 4 closets, escritório, sala íntima, dependência completa, 2 vagas, prédio de luxo.
+8. **Miguel Couto, 82 — Icaraí** — Reel: https://www.instagram.com/reel/Dfwx_cVzQH3/
+   Tour completo: fechadura eletrônica, sala/varanda com churrasqueira, cozinha planejada, 2+ quartos, apresentado pela corretora.
+9. **Jardim Icaraí — 2 quartos** — Reel: https://www.instagram.com/reel/DTblbewE9_E/
+   “Excelente 2 quartos”: suíte com armários, segundo quarto/home office, cozinha planejada, prédio com academia e salão de jogos/festas.
+10. **Piratininga — vista Lagoa** — Reels: https://www.instagram.com/reel/DbTHxCbxYXf/ e https://www.instagram.com/reel/DdEfDQ5zZMM/
+    Alto padrão, varanda/terraço amplo com vista para a Lagoa de Piratininga e o mar. Um dos posts cita **R$ 4.200.000**.
+11. **Chácaras São Francisco — condomínio clube** — Reel: https://www.instagram.com/reel/DfYOXXMzFgT/
+    Proposta família: condomínio com lazer completo tipo clube, áreas verdes, piscina.
+12. **Frente mar — Icaraí (residência)** — Reel: https://www.instagram.com/reel/DHJIyYqxjMJ/
+    Abertura com drone sobre a Baía de Guanabara, Pão de Açúcar ao fundo, casa frente mar com píer/deck próprio. Imóvel-âncora visual do hero secundário.
+
+Regras para esta base:
+- Nenhum outro imóvel entra no seed. Imóvel novo só nasce no painel ou de um post real importado.
+- Todo imóvel tem campo obrigatório `instagramUrl` (origem) e `sourceCaption` (legenda original, sem reescrever).
+- Foto de capa de cada imóvel = miniatura/foto real do post de origem. Se a mídia original não puder ser incorporada, use o frame do Reel com o link para o Instagram — **nunca uma foto de banco como se fosse aquele imóvel**.
+- Status real por imóvel: `Disponível / Verificar disponibilidade / Vendido` — padrão inicial: **Verificar disponibilidade**, até a administradora confirmar no painel.
+
+---
+
+## 4. IDENTIDADE VISUAL — SISTEMA, NÃO DECORAÇÃO
+
+### 4.1. Cores (extraídas dos cards de encerramento e da orla)
+- `--marinho` **#0A1622** — fundo escuro principal, cards finais dos vídeos, rodapé, hero noturno.
+- `--marinho-2` **#10222F** — superfícies escuras secundárias.
+- `--areia` **#F4EFE6** — fundo claro principal (não usar branco puro como fundo geral).
+- `--papel` **#FBF9F4** — cartões e áreas de leitura.
+- `--tinta` **#14202B** — texto principal sobre claro.
+- `--dourado` **#C2A15C** — apenas linha, detalhe, preço em destaque e estados de hover. Nunca fundo chapado, nunca gradiente.
+- `--cinza-mar` **#6B7A83** — texto secundário, legendas, metadados.
+Contraste mínimo WCAG AA em todo texto. Dourado nunca carrega texto pequeno sobre claro.
+
+### 4.2. Tipografia editorial
+- Títulos: **Fraunces** (serifada editorial, com optical size) — alternativa aceitável: Playfair Display. Pesos 400/500/600, itálico pontual para uma palavra por título (ex.: endereços *desejados*).
+- Texto e interface: **Manrope** ou Inter — 400/500/600/700.
+- Ficha técnica, preços, metadados: tabular, caixa alta pequena com tracking de 0,12em para rótulos (“QUARTOS”, “ÁREA”, “BAIRRO”).
+- Escala fluida com `clamp()`: H1 hero 44→92px, H2 34→56px, corpo 16→18px, legenda 12–13px.
+- Entrelinha generosa (1,15 títulos / 1,65 texto). Medida máxima de leitura: 65ch.
+
+### 4.3. Fotografia e textura
+- Fotos sempre em proporção intencional: hero 16:9/21:9, imóveis 4:3 ou 3:2, Reels 9:16, retrato da corretora 4:5. Nada de foto esticada.
+- Tratamento único: leve aumento de contraste, sombras azuladas, sem filtro “Instagram 2012”.
+- Molduras finas de 1px em `--tinta` a 12% ou filete dourado em detalhe — sem sombras pesadas, sem cantos exagerados (raio máximo 4px em fotos, 8px em cartões funcionais).
+
+### 4.4. Logotipo
+Recrie em texto/SVG limpo: **ICARAÍ IMÓVEIS** em caixa alta com tracking amplo + filete + “NITERÓI” pequeno abaixo, nas versões marinho/areia e areia/marinho, a partir da marca de encerramento dos vídeos. Não desenhe ícone genérico de casinha/telhado.
+
+---
+
+## 5. ARQUITETURA DO SITE — PÁGINAS E SEÇÕES
+
+Navegação principal fixa, fina, que some ao descer e volta ao subir, fundo que vira marinho translúcido com blur após o hero:
+**Início · Imóveis · Icaraí e bairros · A corretora · Instagram · Contato** + botão **WhatsApp** sempre visível.
+
+### 5.1. Home — roteiro de filme em 7 atos
+1. **Ato 1 — Hero cinematográfico.** Tela cheia, orla de Icaraí ao entardecer. Sobre a imagem, em sequência: rótulo “ICARAÍ IMÓVEIS — NITERÓI, RJ”, H1 “Conectando pessoas aos endereços mais desejados de Niterói.” (slogan real, com *desejados* em itálico dourado), subtítulo curto e verdadeiro: “Apartamentos e coberturas em Icaraí e na orla de Niterói, apresentados pessoalmente, imóvel a imóvel.” CTAs: “Ver imóveis” e “Falar no WhatsApp”. Rodapé do hero: barra fina de busca real (bairro, quartos, faixa de preço) que filtra a página de imóveis — funciona, não é enfeite. Indicador “role” discreto.
+2. **Ato 2 — Imóveis em cena.** Seleção editorial (não grade uniforme): 1 imóvel grande em destaque + sequência assimétrica dos demais da base real. Cada item: foto real, bairro + rua/edifício, quartos/suítes/vagas/área quando confirmados, preço ou “Consulte”, link “Ver o tour” para o Reel de origem. Filtros funcionais no topo.
+3. **Ato 3 — Icaraí, o bairro.** Seção clara, editorial: Praia de Icaraí, Campo de São Bento, MAC, Rua Coronel Moreira César, orla e vista para o Rio — texto curto, factual, com fotos atmosféricas **identificadas como fotos do bairro, não de imóveis**. Mini-mapa/lista de distâncias apenas com pontos reais e sem tempos inventados.
+4. **Ato 4 — A corretora.** Retrato/apresentação da Luzanira Campos: quem apresenta os vídeos é quem atende você. Texto só com o confirmado: apresentação pessoal dos imóveis, atendimento direto pelo WhatsApp oficial, frase dela “Será um prazer atendê-lo”. CTA direto para o WhatsApp dela. Sem currículo inventado, sem CRECI exibido até cadastro no painel.
+5. **Ato 5 — Direto do Instagram.** Grade viva dos posts reais (seção 6). Título: “Direto do @icarai.imoveis”. Cada item abre o post original.
+6. **Ato 6 — Como funciona comprar com ela.** 3 passos reais e curtos: 1) Você conta o que procura no WhatsApp; 2) Visita acompanhada ao imóvel; 3) Proposta e documentação com acompanhamento até a escritura. Sem promessas jurídicas/financeiras inventadas, sem “financiamento garantido”.
+7. **Ato 7 — Fechamento.** Fundo marinho, frase do slogan em serifada grande, WhatsApp em destaque, e-mail, Instagram, horário de atendimento **apenas se cadastrado no painel** (senão, omitir). Formulário de contato que salva lead de verdade (seção 8).
+
+### 5.2. Página Imóveis (/imoveis)
+- Filtros que funcionam e combinam: busca por texto (rua, edifício, bairro), bairro, tipo (apartamento/cobertura/casa), quartos, faixa de preço, ordenação (recentes do Instagram, menor preço, maior área).
+- Estado vazio humano: “Nenhum imóvel bate com esses filtros agora. Fale com a Luzanira no WhatsApp — nem tudo entra no site no mesmo dia.”
+- Contagem real de resultados, URL com filtros compartilháveis, paginação/carregar mais sem recarregar tudo.
+
+### 5.3. Página do imóvel (/imoveis/:slug)
+A página mais importante do site. Ordem obrigatória:
+1. Título: edifício/rua + bairro — nunca título clickbait.
+2. Preço (ou “Consulte”), condomínio/IPTU **só se estiverem na legenda de origem** — senão “a consultar”.
+3. Player/quadro do Reel original (embed/link oficial) + galeria das fotos reais do post, com lightbox, teclado e swipe.
+4. Ficha técnica completa em tabela editorial: área, quartos, suítes, banheiros, vagas, andar, varanda, vista, mobiliado, lazer do prédio — campo sem dado confirmado aparece como “Consultar”, nunca some fingindo que não existe nem é preenchido com chute.
+5. Descrição: comece pela **legenda original do post, preservada**, identificada como “Texto original da publicação”. Abaixo, se houver, texto editorial complementar claramente separado — sem contradizer a legenda.
+6. “O bairro em volta”: 4–6 pontos reais próximos citados nas legendas ou verificáveis (praia, Campo de São Bento, comércio da Moreira César etc.), sem distâncias inventadas.
+7. CTA fixo no mobile: “Agendar visita no WhatsApp” — abre `wa.me/5521970183509` com mensagem pré-preenchida nomeando aquele imóvel e sua URL de origem no Instagram.
+8. Imóveis semelhantes **reais**, pelo mesmo bairro/faixa.
+9. Selo discreto: “Anúncio a partir da publicação de [data, se houver] no @icarai.imoveis — confirme disponibilidade antes de visitar.”
+
+### 5.4. Páginas de bairro (/bairros/:slug)
+Uma página enxuta por bairro com posts reais: Icaraí, Jardim Icaraí, Charitas, São Francisco, Piratininga, Ingá. Texto factual curto + imóveis reais daquele bairro + posts do Instagram dali. Bairro sem imóvel no momento mostra os posts e o CTA de WhatsApp, não uma página vazia.
+
+### 5.5. A corretora (/a-corretora) e Contato (/contato)
+- /a-corretora: história apenas com fatos confirmados do perfil, foto/vídeo real dela dos tours, lista dos edifícios que ela mais apresenta (Strauss, Villa Cipriane, Oscar Pereira da Silva etc., porque estão nos posts), CTA WhatsApp.
+- /contato: WhatsApp grande e clicável, e-mail confirmado, Instagram, formulário funcional, aviso LGPD curto. Sem endereço físico e sem mapa de escritório até confirmação no painel.
+
+---
+
+## 6. INSTAGRAM REAL — SEM FEED FALSO
+
+- Seção e página de feed exibem **somente** publicações reais de @icarai.imoveis, cada uma com: mídia/miniatura real, trecho da legenda original, data se disponível, tipo (Reel/foto/carrossel) e link permanente para o post.
+- Estruture o código em duas camadas:
+  1. `instagramSeed` — as publicações reais listadas na seção 3.1, já ligadas por URL, para o site nascer com conteúdo verdadeiro.
+  2. `InstagramService` — camada de integração oficial preparada (Meta/Instagram Graph API via backend, token **somente** em variável de ambiente/backend, OAuth, renovação, cron de sincronização, deduplicação por ID original, logs). Enquanto não houver credencial configurada, o painel mostra honestamente **“Aguardando conexão oficial”** e o site usa apenas o seed real — nunca uma simulação disfarçada de conexão.
+- Proibido: scraping, login automatizado, cookie de sessão, pedir senha, expor token no front, inventar curtidas/comentários/seguidores.
+- Estados reais implementados: conectado, aguardando credencial, sincronizando, token expirado, erro de permissão, nenhuma publicação, mídia indisponível (mostra o card com link, sem foto falsa).
+- No painel: conectar/reconectar, “sincronizar agora”, escolher destaques, ocultar/reativar uma publicação no site, abrir original, ver histórico e erros de sincronização.
+
+---
+
+## 7. BUSCA, CONVERSÃO E WHATSAPP — TUDO FUNCIONANDO
+
+- Todo CTA de WhatsApp usa o número oficial **5521970183509** com mensagem contextual pré-preenchida (home, imóvel específico, bairro, corretora). Teste cada um.
+- Botão flutuante de WhatsApp: discreto, marinho/dourado, some quando o rodapé/CTA final está visível, nunca cobre conteúdo no mobile.
+- Formulários salvam de verdade: nome, contato, imóvel de interesse, mensagem, origem (página), consentimento LGPD. Validação, máscara de telefone BR, sucesso com próximo passo claro, erro sem perder o que foi digitado.
+- “Quero vender meu imóvel” — página/formulário próprio e curto, pois captação faz parte do trabalho de uma imobiliária local: bairro, tipo, quartos, contato. Sem avaliação automática inventada — a resposta é “a Luzanira entra em contato”.
+- Compartilhamento por imóvel (WhatsApp, copiar link) com Open Graph próprio por imóvel.
+
+---
+
+## 8. PAINEL ADMINISTRATIVO (/admin) — COMPLETO E HONESTO
+
+Acesso por login (Firebase Auth se houver chaves; senão, autenticação local de demonstração **rotulada como demonstração** na tela de login — nunca finja segurança que não existe). Link discreto “Área da corretora” no rodapé.
+
+O painel precisa permitir, salvando de verdade (Firestore se configurado; senão persistência local estruturada com a mesma modelagem, pronta para migrar):
+- **Imóveis:** criar/editar/excluir, fotos, ficha técnica, preço, status, destaque na home, ordem, `instagramUrl` e legenda de origem, selo VERIFICAR.
+- **Instagram:** status real da conexão, última sincronização, publicações importadas, destaques, ocultas, logs de erro.
+- **Leads:** lista dos formulários e cliques de visita (data, imóvel, contato, origem), marcar como atendido, exportar CSV.
+- **Conteúdo:** textos da home, página da corretora, bairros, slogan, contatos, e-mail, CRECI (campo vazio até preencher), SEO por página.
+- **Configurações:** identidade (cores/logo), WhatsApp oficial, redes sociais, chaves/integrações apenas como status (nunca exibir segredo).
+- **Diagnóstico:** checklist vivo — o que está funcionando, o que aguarda credencial (Meta, Firebase), o que está em modo local.
+Toda ação do painel reflete no site sem novo deploy. Nenhum botão decorativo.
+
+---
+
+## 9. TECNOLOGIA, DADOS E ESTRUTURA
+
+- Stack do projeto no AI Studio: **React + TypeScript + Tailwind CSS**, componentes reutilizáveis, rotas claras. Ícones: Lucide, apenas funcionais.
+- Modelagem (coleções/arquivos equivalentes): `properties`, `instagramMedia`, `instagramSyncLogs`, `leads`, `pages`, `neighborhoods`, `settings`, `testimonials` (vazia até cadastro real), `auditLogs`.
+- Cada imóvel: `id, slug, title, building, street, neighborhood, city='Niterói', state='RJ', type, price|null, condoFee|null, iptu|null, areaM2|null, bedrooms, suites|null, bathrooms|null, parking|null, floor|null, features[], descriptionOriginal, descriptionEditorial|null, media[], instagramUrl, instagramPublishedAt|null, status, featured, verifyFlags[], createdAt, updatedAt`.
+- Imagens próprias enviadas no painel: armazenamento preparado para Vercel Blob/Firebase Storage via backend, com otimização, WebP/AVIF, tamanhos responsivos e carregamento progressivo. Mídia do Instagram: usar URL/embed oficial e link de origem — não copiar mídia alheia para o Blob.
+- Variáveis de ambiente documentadas num painel/README interno: Meta/Instagram, Firebase, Blob/Storage, domínio. Nenhum segredo no código-fonte nem no front.
+- SEO completo: título/descrição por página e por imóvel, Open Graph/Twitter com foto real do imóvel, canonical, sitemap.xml, robots.txt, JSON-LD `RealEstateListing`/`Residence` **só com dados confirmados**, URLs amigáveis em português.
+- LGPD e segurança: política de privacidade, consentimento nos formulários, validação e sanitização, rate limit nas rotas sensíveis (quando houver backend), rotas do admin protegidas, logs de alteração.
+- Acessibilidade: foco visível, navegação por teclado, alt text descritivo real, contraste AA, alvos de toque ≥ 44px, `prefers-reduced-motion`.
+
+### Responsividade — inegociável
+Mobile primeiro de verdade: hero legível sem zoom, ficha técnica em acordeão elegante, galeria por swipe, CTA de visita fixo, filtros em gaveta. Testar mentalmente em 360px, 390px, 768px, 1280px e 1600px — sem rolagem horizontal, sem texto cortado, sem botão inalcançável.
+
+---
+
+## 10. ORDEM DE EXECUÇÃO — FAÇA NESTA ORDEM, SEM PULAR
+
+1. **Fundação + Intro:** design system (cores, fontes, espaçamentos), layout, navegação, rodapé — e a **intro de cinema da Seção 2A** com o arquivo `public/videos/intro-icarai-imoveis.mp4`, botão “Pular intro”, transição de saída e o site montando em paralelo por baixo dela.
+2. **Dados reais:** seed de imóveis e posts da seção 3.1, tipos, serviço de dados.
+3. **Home cinematográfica** nos 7 atos.
+4. **Imóveis:** listagem com filtros reais, página do imóvel completa.
+5. **Bairros, Corretora, Contato, Vender meu imóvel.**
+6. **Instagram:** feed real do seed + `InstagramService` + estados de erro.
+7. **Conversão:** WhatsApp contextual, formulários que salvam, leads.
+8. **Admin:** CRUD, Instagram, leads, conteúdo, diagnóstico.
+9. **Acabamento de cinema:** GSAP/Lenis, parallax contido, grain, microinterações, revisão de ritmo.
+10. **Qualidade:** SEO, acessibilidade, performance, testes da seção 11.
+
+Não entregue uma landing page no lugar do site. Não pare na home. Construa todas as rotas acima funcionais na mesma entrega.
+
+---
+
+## 11. TESTES E CRITÉRIO DE PRONTO
+
+Antes de encerrar, verifique e corrija, item a item:
+- [ ] Nenhuma menção a “Vem com Brasileiro”, Benjamim ou qualquer marca anterior.
+- [ ] Nome, @, slogan e WhatsApp (21) 97018-3509 idênticos ao perfil em todas as páginas.
+- [ ] Nenhum CRECI, endereço, depoimento, métrica ou ano de fundação exibido sem estar confirmado/cadastrado.
+- [ ] Todo imóvel do catálogo tem `instagramUrl` real; toda foto de imóvel é do post de origem.
+- [ ] Busca e todos os filtros retornam resultados corretos, inclusive o estado vazio.
+- [ ] Todo botão de WhatsApp abre conversa com a mensagem certa para aquele imóvel/página.
+- [ ] Formulários salvam, validam, mostram sucesso/erro e aparecem em Leads no admin.
+- [ ] Admin edita um imóvel e a alteração aparece no site sem redeploy.
+- [ ] Feed do Instagram só tem posts reais, com link permanente funcionando.
+- [ ] Sem credencial da Meta, o painel diz “Aguardando conexão oficial” — em nenhum lugar diz “conectado”.
+- [ ] Intro: o arquivo em `public/videos/intro-icarai-imoveis.mp4` é exatamente o fornecido (30s, vertical, mudo), toca em tela cheia sem distorcer no celular e no desktop 21:9, e o único elemento sobre ele é o botão “Pular intro”.
+- [ ] Intro: pular funciona na hora (clique, toque e Esc), o vídeo termina sozinho aos 30s, e nos dois casos a transição de 900ms revela um site **já carregado** — sem spinner depois da intro.
+- [ ] Intro: ela toca só uma vez por sessão (`sessionStorage`), não aparece em link direto com hash/imóvel, e com erro de rede, `prefers-reduced-motion` ou `Save-Data` o site abre direto sem tela preta.
+- [ ] Intro na Vercel: a URL `/videos/intro-icarai-imoveis.mp4` responde 200 no deploy, com o cache longo configurado, e o vídeo não está dentro do bundle JS.
+- [ ] Mobile 360px: hero, galeria, ficha, filtros e CTA fixo usáveis com uma mão.
+- [ ] Com `prefers-reduced-motion`, nada se move além do essencial.
+- [ ] Build de produção sem erros, sem console.log esquecido, sem segredo no front.
+
+**Entrega final:** site completo em produção/preview + um resumo curto no chat do Builder dizendo: rotas criadas, imóveis reais cadastrados (com origem), o que está funcionando, e o que aguarda credencial/confirmação da administradora (Meta, Firebase, CRECI, e-mail, disponibilidade/preço dos itens marcados VERIFICAR). Sem esse resumo honesto, a entrega está incompleta.
+
+Comece agora pela fundação e pelos dados reais. A referência visual é um filme sobre morar em Icaraí — não um template de imobiliária.

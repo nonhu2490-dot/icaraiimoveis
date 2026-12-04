@@ -1,0 +1,243 @@
+{
+  "entities": {
+    "Property": {
+      "title": "Property",
+      "description": "Imóvel real do catálogo da Icaraí Imóveis vinculado a publicação oficial do @icarai.imoveis.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "slug": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "building": { "type": "string", "maxLength": 160 },
+        "street": { "type": "string", "maxLength": 160 },
+        "neighborhood": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "city": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "state": { "type": "string", "minLength": 2, "maxLength": 10 },
+        "type": { "type": "string", "enum": ["Apartamento", "Cobertura", "Casa", "Comercial", "Chácara / Casa"] },
+        "code": { "type": "string", "maxLength": 40 },
+        "price": { "type": "number" },
+        "priceText": { "type": "string", "maxLength": 160 },
+        "publishedDate": { "type": "string", "maxLength": 32 },
+        "condoFee": { "type": "number" },
+        "iptu": { "type": "number" },
+        "areaM2": { "type": "number" },
+        "bedrooms": { "type": "number" },
+        "suites": { "type": "number" },
+        "bathrooms": { "type": "number" },
+        "parking": { "type": "number" },
+        "floor": { "type": "string", "maxLength": 40 },
+        "features": { "type": "array" },
+        "descriptionOriginal": { "type": "string", "maxLength": 4000 },
+        "descriptionEditorial": { "type": "string", "maxLength": 4000 },
+        "media": { "type": "array" },
+        "previewImageUrl": { "type": "string", "maxLength": 1000 },
+        "previewVideoUrl": { "type": "string", "maxLength": 1000 },
+        "instagramUrl": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "instagramShortcode": { "type": "string", "maxLength": 64 },
+        "instagramPublishedAt": { "type": "string", "maxLength": 64 },
+        "status": { "type": "string", "enum": ["Disponível", "Verificar disponibilidade", "Vendido"] },
+        "featured": { "type": "boolean" },
+        "order": { "type": "number" },
+        "verifyFlags": { "type": "array" },
+        "nearbyPoints": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "slug", "title", "neighborhood", "city", "state", "type", "instagramUrl", "status", "featured", "createdAt", "updatedAt"]
+    },
+    "InstagramMedia": {
+      "title": "InstagramMedia",
+      "description": "Publicação real do perfil oficial @icarai.imoveis.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "shortcode": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "permalink": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "mediaType": { "type": "string", "enum": ["REEL", "IMAGE", "CAROUSEL_ALBUM"] },
+        "caption": { "type": "string", "maxLength": 4000 },
+        "thumbnailUrl": { "type": "string", "maxLength": 1000 },
+        "publishedAt": { "type": "string", "maxLength": 64 },
+        "neighborhood": { "type": "string", "maxLength": 100 },
+        "propertySlug": { "type": "string", "maxLength": 160 },
+        "featured": { "type": "boolean" },
+        "hidden": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "shortcode", "permalink", "mediaType", "featured", "hidden", "createdAt", "updatedAt"]
+    },
+    "InstagramSyncLog": {
+      "title": "InstagramSyncLog",
+      "description": "Registro de sincronização da Instagram Graph API.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "status": { "type": "string", "enum": ["awaiting_credentials", "syncing", "connected", "token_expired", "permission_error", "error"] },
+        "message": { "type": "string", "maxLength": 1000 },
+        "syncedCount": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "status", "message", "createdAt"]
+    },
+    "Lead": {
+      "title": "Lead",
+      "description": "Lead enviado por visitante interessado em comprar ou vender imóvel.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "phone": { "type": "string", "minLength": 8, "maxLength": 32 },
+        "email": { "type": "string", "maxLength": 160 },
+        "interestType": { "type": "string", "enum": ["compra", "venda", "contato", "visita"] },
+        "propertyId": { "type": "string", "maxLength": 128 },
+        "propertyTitle": { "type": "string", "maxLength": 200 },
+        "neighborhood": { "type": "string", "maxLength": 100 },
+        "propertyType": { "type": "string", "maxLength": 60 },
+        "bedrooms": { "type": "string", "maxLength": 20 },
+        "message": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "sourcePath": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "lgpdConsent": { "type": "boolean" },
+        "status": { "type": "string", "enum": ["new", "contacted", "archived"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "phone", "interestType", "message", "sourcePath", "lgpdConsent", "status", "createdAt"]
+    },
+    "SitePage": {
+      "title": "SitePage",
+      "description": "Conteúdo editorial editável das páginas públicas do site.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 80, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "seoTitle": { "type": "string", "maxLength": 160 },
+        "seoDescription": { "type": "string", "maxLength": 320 },
+        "headline": { "type": "string", "maxLength": 300 },
+        "subheadline": { "type": "string", "maxLength": 600 },
+        "body": { "type": "string", "maxLength": 8000 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "title", "updatedAt"]
+    },
+    "Neighborhood": {
+      "title": "Neighborhood",
+      "description": "Página e guia factual de bairro em Niterói com publicações reais.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 80, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "slug": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "summary": { "type": "string", "maxLength": 1000 },
+        "editorialText": { "type": "string", "maxLength": 5000 },
+        "highlights": { "type": "array" },
+        "atmosphereImage": { "type": "string", "maxLength": 500 },
+        "atmosphereCaption": { "type": "string", "maxLength": 300 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "slug", "name", "summary", "updatedAt"]
+    },
+    "SiteSettings": {
+      "title": "SiteSettings",
+      "description": "Configurações institucionais confirmadas da Icaraí Imóveis.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "brandName": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "instagramHandle": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "slogan": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "whatsappNumber": { "type": "string", "minLength": 8, "maxLength": 30 },
+        "email": { "type": "string", "maxLength": 160 },
+        "emailConfirmed": { "type": "boolean" },
+        "creci": { "type": "string", "maxLength": 60 },
+        "officeAddress": { "type": "string", "maxLength": 300 },
+        "businessHours": { "type": "string", "maxLength": 160 },
+        "brokerName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "introEnabled": { "type": "boolean" },
+        "introVideoUrl": { "type": "string", "maxLength": 500 },
+        "introPosterUrl": { "type": "string", "maxLength": 500 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "brandName", "instagramHandle", "slogan", "whatsappNumber", "brokerName", "introEnabled", "updatedAt"]
+    },
+    "Testimonial": {
+      "title": "Testimonial",
+      "description": "Depoimentos reais autorizados (vazio até cadastro da administradora).",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "authorName": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "neighborhood": { "type": "string", "maxLength": 100 },
+        "quote": { "type": "string", "minLength": 5, "maxLength": 1000 },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "authorName", "quote", "published", "createdAt"]
+    },
+    "AuditLog": {
+      "title": "AuditLog",
+      "description": "Log de alterações realizadas no painel administrativo.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "action": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "entity": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "entityId": { "type": "string", "maxLength": 128 },
+        "actorEmail": { "type": "string", "maxLength": 160 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "action", "entity", "actorEmail", "createdAt"]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Registro explícito de usuário administrador autorizado.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "email": { "type": "string", "maxLength": 160 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/properties/{propertyId}": {
+      "schema": { "$ref": "#/entities/Property" },
+      "description": "Catálogo público de imóveis reais da Icaraí Imóveis."
+    },
+    "/instagramMedia/{mediaId}": {
+      "schema": { "$ref": "#/entities/InstagramMedia" },
+      "description": "Publicações reais sincronizadas/importadas do @icarai.imoveis."
+    },
+    "/instagramSyncLogs/{logId}": {
+      "schema": { "$ref": "#/entities/InstagramSyncLog" },
+      "description": "Histórico de sincronizações da Instagram Graph API (restrito ao admin)."
+    },
+    "/leads/{leadId}": {
+      "schema": { "$ref": "#/entities/Lead" },
+      "description": "Leads enviados pelos visitantes (criação pública validada; leitura/edição restrita ao admin)."
+    },
+    "/pages/{pageId}": {
+      "schema": { "$ref": "#/entities/SitePage" },
+      "description": "Conteúdo editorial das páginas do site."
+    },
+    "/neighborhoods/{neighborhoodId}": {
+      "schema": { "$ref": "#/entities/Neighborhood" },
+      "description": "Bairros reais de Niterói com histórico de publicações."
+    },
+    "/settings/{settingId}": {
+      "schema": { "$ref": "#/entities/SiteSettings" },
+      "description": "Configurações institucionais da imobiliária."
+    },
+    "/testimonials/{testimonialId}": {
+      "schema": { "$ref": "#/entities/Testimonial" },
+      "description": "Depoimentos reais autorizados (vazio inicialmente)."
+    },
+    "/auditLogs/{logId}": {
+      "schema": { "$ref": "#/entities/AuditLog" },
+      "description": "Logs de auditoria do painel administrativo."
+    },
+    "/admins/{uid}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Usuários administradores autorizados."
+    }
+  }
+}

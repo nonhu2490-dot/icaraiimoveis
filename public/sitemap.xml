@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc><priority>1.0</priority></url>
+  <url><loc>/imoveis</loc><priority>0.9</priority></url>
+  <url><loc>/bairros/icarai</loc><priority>0.8</priority></url>
+  <url><loc>/bairros/jardim-icarai</loc><priority>0.8</priority></url>
+  <url><loc>/bairros/charitas</loc><priority>0.8</priority></url>
+  <url><loc>/bairros/sao-francisco</loc><priority>0.8</priority></url>
+  <url><loc>/bairros/piratininga</loc><priority>0.8</priority></url>
+  <url><loc>/bairros/inga</loc><priority>0.7</priority></url>
+  <url><loc>/a-corretora</loc><priority>0.8</priority></url>
+  <url><loc>/instagram</loc><priority>0.7</priority></url>
+  <url><loc>/contato</loc><priority>0.8</priority></url>
+  <url><loc>/vender</loc><priority>0.8</priority></url>
+  <url><loc>/privacidade</loc><priority>0.3</priority></url>
+</urlset>
